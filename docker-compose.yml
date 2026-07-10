@@ -1,0 +1,26 @@
+services:
+  server:
+    build:
+      context: ./server
+    container_name: ci-cd-server
+    ports:
+      - "4000:4000"
+    networks:
+      - ci-cd-net
+    restart: unless-stopped
+
+  client:
+    build:
+      context: ./client
+    container_name: ci-cd-client
+    ports:
+      - "3000:3000"
+    depends_on:
+      - server
+    networks:
+      - ci-cd-net
+    restart: unless-stopped
+
+networks:
+  ci-cd-net:
+    driver: bridge
