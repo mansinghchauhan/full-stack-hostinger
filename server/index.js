@@ -6,7 +6,7 @@ const PORT = 4000;
 
 // Middleware
 app.use(express.json());
-app.use(cors({ origin: ["http://localhost:5173","http://localhost:5174","http://localhost:3000"],credentials: true }));
+app.use(cors({ origin: ["http://localhost:5173","http://localhost:5174","http://localhost:3000","http://65.0.20.219:3000"],credentials: true }));
 
 // GET API
 app.get("/", (req, res) => {
