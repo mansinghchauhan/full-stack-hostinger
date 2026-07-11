@@ -1,5 +1,6 @@
 const express = require("express");
 const cors = require("cors");
+const os = require('os');
 
 const app = express();
 const PORT = 4000;
@@ -10,7 +11,7 @@ app.use(cors({ origin: ["http://localhost:5173","http://localhost:5174","http://
 
 // GET API
 app.get("/", (req, res) => {
-  res.send("Hello Express!");
+  res.send(`Hello Express! Server running on ${os.hostname()}`);
 });
 
 // GET API
