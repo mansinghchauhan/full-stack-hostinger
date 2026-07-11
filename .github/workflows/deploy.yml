@@ -47,10 +47,10 @@ jobs:
           username: ${{ secrets.EC2_USERNAME }}
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
-            cd ~/ci-cd
+           cd ~/projects/full-stack-hostinger
 
             docker compose pull
 
             docker compose up -d
 
-            docker image prune -af# workflow test
+            docker image prune -af
