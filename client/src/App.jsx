@@ -17,7 +17,7 @@ function App() {
 
   return (
     <div>
-      <h2>Users from API</h2>
+      <h2>Users from API maan singh</h2>
       {error && <p>Error: {error}</p>}
       <ul>
         {users.map((user) => (
